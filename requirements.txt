@@ -1,0 +1,5 @@
+torch>=2.2,<3
+numpy>=2,<3
+pandas>=2.2,<4
+scikit-learn>=1.6,<2
+scikit-survival>=0.25,<0.29
